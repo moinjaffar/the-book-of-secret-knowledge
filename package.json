@@ -1,0 +1,1 @@
+{"scripts":{"dev":"python3 -m http.server 5173","build":"rm -rf dist && mkdir -p dist && cp index.html dist/index.html && cp -r src dist/src","preview":"python3 -m http.server 4173 -d dist"},"devDependencies":{}}
